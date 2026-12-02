@@ -25,14 +25,14 @@ Then press play and let it run. It works on PulseAudio or PipeWire.
 
 ## Useful options
 
--p spotify records only that player, which stops other apps' track changes from triggering splits.
--o ~/Music/Rips changes the output folder.
---keep-partial also keeps incomplete songs.
+-p spotify records only that player, which stops other apps' track changes from triggering splits.  
+-o ~/Music/Rips changes the output folder.    
+--keep-partial also keeps incomplete songs.  
 
 ## Limitations
 
-Splits and tags follow the player's track-change events, so there can be a fraction of a second of trimming at track boundaries.
-Tag accuracy depends on what the player reports. Browser players sometimes give poor metadata.
-Like Cinch, this records in real time, so a 4-minute song takes 4 minutes. The recording is re-encoded, so quality is slightly below the original stream.
+Splits and tags follow the player's track-change events, so there can be a fraction of a second of trimming at track boundaries.  
+Tag accuracy depends on what the player reports. Browser players sometimes give poor metadata.  
+Like Cinch, this records in real time, so a 4-minute song takes 4 minutes. The recording is re-encoded, so quality is slightly below the original stream.  
 
 If your player doesn't report track info (run playerctl metadata while playing to check), tell me what you're streaming from and I can adapt it.
